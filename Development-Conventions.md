@@ -1,0 +1,24 @@
+# Development Conventions
+
+## Commit format
+
+`type: description`, e.g. `feat: add per-app selection toggle`. Types: feat, fix, refactor, test, docs, chore. Reference the relevant issue number where useful (e.g. `#2`), no implementation-detail stats in the message.
+
+## Code style
+
+- Kotlin, one class/interface/enum per file.
+- No hardcoded values — named constants or config.
+- Immutable data models (data classes, `val`, immutable collections at boundaries).
+- MVVM: Compose UI + ViewModels in `ui/`, repository + persistence in `data/`, VPN mechanic in `vpn/`.
+- Manual DI via a single `AppContainer` — no Hilt (see [[Architecture]] for why).
+
+## Testing
+
+- TDD where practical: unit tests for anything pure (filtering, selection, persistence, ViewModel state).
+- `VpnService` behavior is verified manually/on-device (see issue [#8](https://github.com/TomasGC/Anglerfish/issues/8) for the checklist) — Robolectric cannot meaningfully exercise real `VpnService.Builder.establish()`.
+- All tests must pass before a commit lands.
+
+## Project tracking
+
+- Backlog and status: [GitHub Issues](https://github.com/TomasGC/Anglerfish/issues) + [project board](https://github.com/users/TomasGC/projects/10/views/1).
+- Session-to-session continuity notes live in `.claude/` (gitignored, not part of this wiki) — see issue [#9](https://github.com/TomasGC/Anglerfish/issues/9).
