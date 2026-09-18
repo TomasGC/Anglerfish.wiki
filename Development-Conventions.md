@@ -2,7 +2,7 @@
 
 ## Commit format
 
-`type: description`, e.g. `feat: add per-app selection toggle`. Types: feat, fix, refactor, test, docs, chore. Reference the relevant issue number where useful (e.g. `#2`), no implementation-detail stats in the message.
+`#N: type: description`, e.g. `#2: feat: add per-app selection toggle`. Types: feat, fix, refactor, test, docs, chore. Always prefix with the GitHub issue number; no implementation-detail stats in the message. Matches the sibling Android projects Raven/Otter for consistency across this developer's projects.
 
 ## Code style
 
