@@ -4,12 +4,14 @@
 
 Most app-level network blockers either block everything or require a VPN subscription/server. Anglerfish lets a user cut internet access for a hand-picked set of apps (ads, trackers, noisy background apps) while everything else on the phone — including the rest of the internet — works normally.
 
-## Core user stories
+## Core user stories (all shipped in v1)
 
-1. **Browse and select apps to block** — see every launchable app on the phone (icon + name) and mark any subset of them as blocked. See issue [#1](https://github.com/TomasGC/Anglerfish/issues/1).
-2. **One-tap Activate/Deactivate** — a single control that instantly cuts internet for every selected app, and instantly restores it when turned off. This is the core value of the product. See issue [#2](https://github.com/TomasGC/Anglerfish/issues/2).
-3. **Persistence** — selections and active/inactive state survive closing the app, background process death, and OS restarts of the background service. See issue [#3](https://github.com/TomasGC/Anglerfish/issues/3).
-4. **Visible indicator while active** — a persistent, always-visible notification while blocking is running, both for Android's requirements and for user trust/transparency. See issue [#4](https://github.com/TomasGC/Anglerfish/issues/4).
+1. **Browse and select apps to block** — see every launchable app on the phone (icon + name) and mark any subset of them as blocked.
+2. **One-tap Activate/Deactivate** — a single control that instantly cuts internet for every selected app, and instantly restores it when turned off. This is the core value of the product.
+3. **Persistence** — selections and active/inactive state survive closing the app, background process death, and OS restarts of the background service.
+4. **Visible indicator while active** — a persistent, always-visible notification while blocking is running, both for Android's requirements and for user trust/transparency.
+
+Implemented across [issues #1-#7](https://github.com/TomasGC/Anglerfish/issues?q=is%3Aissue) — see [[Architecture]] for the module-by-module breakdown; the four user stories above don't map one-to-one onto individual issues (e.g. persistence spans #3's repository and #6's ViewModel).
 
 ## Explicitly out of scope (v1)
 

@@ -4,6 +4,9 @@ Standalone Android app that lets you pick specific installed apps and fully cut 
 
 Not a real VPN, no server, no account, no cloud sync. Everything runs and stays on-device.
 
+v1's core loop (browse, select, activate/deactivate, persist, notification) is complete — see
+[[Product Requirements]] for what shipped and [[Architecture]] for how.
+
 ## Pages
 
 - [[Product Requirements]] — what the app does, from a product/user point of view
