@@ -11,6 +11,7 @@ v1's core loop (browse, select, activate/deactivate, persist, notification) is c
 
 - [[Product Requirements]] — what the app does, from a product/user point of view
 - [[Architecture]] — how it's built, module layout, the VPN mechanic, design decisions
+- [[Known Limitations]] — real-world caveats found in use, why they happen, possible fixes
 - [[Development Conventions]] — commit format, testing approach, coding conventions
 
 ## Backlog
